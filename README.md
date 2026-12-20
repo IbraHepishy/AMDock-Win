@@ -1,3 +1,5 @@
+> **Notice — Moved to AMDock2**: This legacy Windows-only (Python 2.7 / PyQt4) repository is archived and no longer maintained. Active cross-platform development (**Windows, Linux, and macOS**, Python 3.10+ / PySide6, multi-ligand screening, Smina/GNINA CNN, and native PLIP) has moved to **[IbraHepishy/AMDock2](https://github.com/IbraHepishy/AMDock2)** (pre-built native installers on [GitHub Releases](https://github.com/IbraHepishy/AMDock2/releases)).
+
 # AMDock: **A***ssisted* **M***olecular* **Dock***ing with Autodock4 and Autodock Vina*
 AMDock (Assisted Molecular Docking) is a user-friendly graphical tool to assist in the docking of protein-ligand 
 complexes using Autodock-Vina or AutoDock4. This tool integrates several external programs for processing docking input 
